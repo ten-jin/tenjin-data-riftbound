@@ -29,5 +29,10 @@
 	"sideboard": {
 		"minimumSize": 0,
 		"maximumSize": 8
+	},
+	"botDeck": {
+		"name": "Master Yi",
+		"gameName": "Riftbound",
+		"cards": "UNL-113-1 OGN-126-7 OGN-042-5 OGN-043-3 OGN-045-3 OGN-058-3 OGN-132-3 OGN-136-3 SFD-036-3 SFD-097-3 UNL-053-3 VEN-179-3 RAD-081-3 OGN-046-2 SFD-105-2 OGN-280-1 OGS-019-1 SFD-045-1 SFD-056-1 SFD-214-1 SFD-217-1 UNL-192-1 VEN-081-1 VEN-083-1"
 	}
 }
