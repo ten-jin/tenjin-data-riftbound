@@ -1,6 +1,6 @@
 {
 	"name": "Riftbound",
-	"version": "5.2.0",
+	"version": "5.3.1",
 	"sourceUrl": "https://raw.githubusercontent.com/ten-jin/tenjin-data-riftbound/main/Riftbound.json",
 	"sets": {
 		"OGN": "2025-10-31",
@@ -152,7 +152,8 @@
 					{
 						"costs": [
 							{
-								"type": "hand",
+								"type": "discard",
+								"subject": "select",
 								"amount": 1
 							}
 						],
@@ -384,7 +385,7 @@
 							{
 								"costs": [
 									{
-										"type": "recycleSelf",
+										"type": "recycle",
 										"amount": 1
 									}
 								]
@@ -838,16 +839,8 @@
 							"conditionalsSource": [
 								{
 									"min": 1,
-									"type": "amount",
-									"amount": {
-										"playerStat": {
-											"stat": "discarded",
-											"player": {
-												"controllerOf": "recipient"
-											},
-											"window": "turn"
-										}
-									}
+									"type": "eventCount",
+									"event": "discarded"
 								}
 							],
 							"effect": {
@@ -1002,7 +995,8 @@
 							{
 								"costs": [
 									{
-										"type": "hand",
+										"type": "discard",
+										"subject": "select",
 										"amount": 1
 									}
 								]
@@ -1182,11 +1176,11 @@
 			"colors": ["R"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png",
 			"variants": {
-				"OGN-027a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/df878ecc25160bb7e53b254a609ec243e133e8f1-744x1039.png"
+				"OGN-027a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a0b20c3898e2e0e357a4a70ee47ec951adfc3ce0-744x1039.png"
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"players": "self"
@@ -1319,7 +1313,7 @@
 			"colors": ["R"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d6cac988aa7798945e550eba6841d3993868c4a4-744x1039.png",
 			"variants": {
-				"OGN-030a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/60ff1aec7ecb1b11ff89fdb620c6182897a8b402-744x1039.png",
+				"OGN-030a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/15834f1d0179e8f00a4555aaa02e371a55844604-744x1039.png",
 				"VEN-168": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3a7304f3c9897967812940838e978e54e251e545-744x1039.png"
 			},
 			"ability": {
@@ -1374,8 +1368,8 @@
 							"effect": {
 								"modifierGrant": {
 									"query": {
-										"players": "self",
-										"cardTypes": ["spell"]
+										"cardTypes": ["spell"],
+										"players": "self"
 									},
 									"modifiers": [
 										{
@@ -1595,7 +1589,8 @@
 							{
 								"costs": [
 									{
-										"type": "discardRecycle",
+										"type": "recycle",
+										"subject": "select",
 										"amount": 1
 									}
 								]
@@ -1631,7 +1626,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b623ae985bf5f362b6d8d4a17e9b8146aeae3c3-744x1039.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"sourceArea": "discard",
 							"targetQuery": {
@@ -1741,7 +1736,7 @@
 			"colors": ["R"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
 			"variants": {
-				"OGN-039a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ad69bde670ce218adee1d2a618a7295d2fb7bd4c-744x1039.png",
+				"OGN-039a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1afde9afb47444a2bb455965f0f1b40ad2650cf6-744x1039.png",
 				"VEN-SP1": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a14d1be8f014a331f60885013d81a1a8f5c8c076-744x1039.png"
 			},
 			"ability": {
@@ -1805,7 +1800,7 @@
 			"colors": ["R"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c9165d49b8caae9a856433cd5151e8b368eb80b5-744x1039.png",
 			"variants": {
-				"OGN-041a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/744d1b950ae7ef1e6e5b244538a6afb9802e5e3d-744x1039.png"
+				"OGN-041a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bddcfd0d2897f615555ca6bcf597fb057743545c-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -1880,7 +1875,7 @@
 							{
 								"costs": [
 									{
-										"type": "recycleSelf",
+										"type": "recycle",
 										"amount": 1
 									}
 								]
@@ -2174,7 +2169,8 @@
 					{
 						"costs": [
 							{
-								"type": "tapSelect",
+								"type": "tap",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["unit"]
 							}
@@ -2590,7 +2586,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bbe4fec278b8960681f97da658dc2f06ee46c4bd-744x1039.png",
 			"ability": {
 				"effects": {
-					"onStun": [
+					"stunned": [
 						{
 							"targetQuery": {
 								"players": "opponent"
@@ -2902,7 +2898,7 @@
 			"colors": ["G"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fabbcc2f83f397cf07299236a702db05a151053b-744x1039.png",
 			"variants": {
-				"OGN-066a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/933f5d58cc0e27d017982306b9ae0f581c9c8d27-744x1039.png"
+				"OGN-066a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/018ef85ca20f19dcf9bedd9cec995b8f96654650-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -3156,7 +3152,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/139a6d1c62a717bab4cdd75926e7f4aba6efb15d-744x1039.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -3172,7 +3168,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -3308,7 +3304,7 @@
 			"colors": ["G"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1643a6c93626884c93363557e1a483642bda6c45-744x1039.png",
 			"variants": {
-				"OGN-076a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3f2cff3ff3b146c8bfe11594e37e9d8109884273-744x1039.png"
+				"OGN-076a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/90d75d15da665dc96db000876c42e10221189c9b-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -3385,7 +3381,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "killSelf",
+											"type": "kill",
 											"amount": 1
 										}
 									]
@@ -3407,7 +3403,7 @@
 			"colors": ["G"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c6cc55639ad87cf9c8a74d6b3e5292d0b192c9b8-744x1039.png",
 			"variants": {
-				"OGN-078a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d34a98faacd3f7d32afd6fad99c806f202aa9dad-744x1039.png"
+				"OGN-078a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/62b2dbd9df23815b609ecb6ebd82b89a61552561-744x1039.png"
 			},
 			"ability": {
 				"buffLimit": null,
@@ -3437,7 +3433,7 @@
 			"colors": ["G"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3bd1e924bec41b0f733fc8b93dc8918ce5a53ba4-744x1039.png",
 			"variants": {
-				"OGN-079a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/451caa433b1fbe8e9d2b86548b82c3c5f2bac620-744x1039.png"
+				"OGN-079a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4207494e77bfa61bdb9b1dd37b54d6401cd91826-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -3800,7 +3796,7 @@
 							{
 								"costs": [
 									{
-										"type": "recycleSelf",
+										"type": "recycle",
 										"amount": 1
 									}
 								]
@@ -3872,7 +3868,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8023223b55adc44bafe1f8c5f305d3dde6f6d114-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["gear"],
@@ -4178,7 +4174,8 @@
 							{
 								"costs": [
 									{
-										"type": "discardRecycle",
+										"type": "recycle",
+										"subject": "select",
 										"amount": 3
 									}
 								]
@@ -4328,7 +4325,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["spell"],
@@ -4493,7 +4490,8 @@
 										},
 										"conditional": [
 											{
-												"type": "playsFacedown"
+												"type": "facedown",
+												"scope": "canPlay"
 											}
 										]
 									},
@@ -4740,7 +4738,7 @@
 			"colors": ["B"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fc4ee60eaedd5c56a9222fd07482b6a86b11baa4-744x1039.png",
 			"variants": {
-				"OGN-112a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2c8c9619d4afd081de548b511000f7c4b849ec1e-744x1039.png"
+				"OGN-112a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e1868d991c27741ba802d19597e8e8a60cad54bf-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -4815,7 +4813,8 @@
 							{
 								"costs": [
 									{
-										"type": "killSelect",
+										"type": "kill",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["unit", "gear"]
 									}
@@ -4978,12 +4977,12 @@
 			"colors": ["B"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/35be0b10f13611b4f5d828f2a79001036ab57ba1-744x1039.png",
 			"variants": {
-				"OGN-117a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/12dfa6b38edc9b23f216c0a1828474f7506d49c0-744x1039.png",
+				"OGN-117a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/76fe9587af5c6b07513294f171acb02a729424d1-744x1039.png",
 				"VEN-176": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0416b4a447494acac41413a4511bb59ce983b4ec-744x1039.png"
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"players": "self"
@@ -5012,7 +5011,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/10785ab5267ca3ff2dea081d8d18ba47c3858517-744x1039.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"conditionalsSource": [
 								{
@@ -5051,7 +5050,7 @@
 			"colors": ["B"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/cfa28e1abcac1db780d11e82985e13ee5978290d-744x1039.png",
 			"variants": {
-				"OGN-119a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7adc5aa8dba66bf918b8140699cb3a74f7b0efb5-744x1039.png",
+				"OGN-119a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fdee4dc133661bd28a7ee8b9d5a2dda647e72a86-744x1039.png",
 				"SFD-227": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d4c332e90c97e5e70b996598cd4a0f731b77fdef-744x1039.png",
 				"SFD-227*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/608f786c30a7e80db87d3c2d45bc0c26b0840c5e-744x1039.png",
 				"VEN-SP3": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e8d1993018d8317494cbaab4e4dd738c2e80740d-744x1039.png"
@@ -5129,7 +5128,7 @@
 			"colors": ["B"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b05f31bf744972983f61a9f5801b4ffd68fb9ebf-744x1039.png",
 			"variants": {
-				"OGN-121a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0709ab02b75d9acc8f3c4037ec3a4140323150d8-744x1039.png",
+				"OGN-121a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e01afd8b5d5fd468264c2152c080eb4d1625e2aa-744x1039.png",
 				"SFD-230": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7f0962b840d228ad551fb9334fe9bdf76d209e7d-744x1039.png",
 				"SFD-230*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5e31f0ea037604aa531d84c1d56d26f255210b7c-744x1039.png"
 			},
@@ -5188,7 +5187,8 @@
 														"query": {
 															"conditional": [
 																{
-																	"type": "playsFacedown"
+																	"type": "facedown",
+																	"scope": "canPlay"
 																}
 															],
 															"source": {
@@ -5394,7 +5394,7 @@
 							{
 								"costs": [
 									{
-										"type": "recycleSelf",
+										"type": "recycle",
 										"amount": 1
 									}
 								]
@@ -5850,7 +5850,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6f0931db65e25e0a8d8351ffb97f8deed5dc0aa9-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -6074,7 +6074,8 @@
 					{
 						"costs": [
 							{
-								"type": "buffSelect",
+								"type": "buff",
+								"subject": "select",
 								"amount": 1
 							}
 						],
@@ -6128,7 +6129,8 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "buffSelect",
+											"type": "buff",
+											"subject": "select",
 											"amount": 1
 										}
 									]
@@ -6224,7 +6226,8 @@
 					{
 						"costs": [
 							{
-								"type": "buffSelect"
+								"type": "buff",
+								"subject": "select"
 							}
 						],
 						"optionality": "optional",
@@ -6258,7 +6261,7 @@
 			"colors": ["O"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eca1aec1304de9c237751eb0aeed620b9ad0408e-744x1039.png",
 			"variants": {
-				"OGN-151a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/68d9364d3138e06a25724a0aaae0b7226472cd68-744x1039.png",
+				"OGN-151a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/58cb8ce0d8507f81ce69643f81c8fe306e7027d9-744x1039.png",
 				"OGN-151b": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/7838ffad8a60f703c896dc7156c081ace55c58ca-1920x1080.jpg?rect=573,0,773,1080"
 			},
 			"ability": {
@@ -6328,7 +6331,7 @@
 											"matching": ["C"]
 										},
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -6556,7 +6559,7 @@
 							{
 								"costs": [
 									{
-										"type": "buffSelf",
+										"type": "buff",
 										"amount": 1
 									}
 								]
@@ -6636,7 +6639,7 @@
 			"colors": ["O"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/bcb15f95f4a72f8b070a3b1cd54e6482fe1a4b3e-744x1039.png",
 			"variants": {
-				"OGN-158a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/faceb90b6a46e79eadba43871b8cffe1ec5037a7-744x1039.png"
+				"OGN-158a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b6f34f716e8344b6efce064e70836db43174d134-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -6819,7 +6822,7 @@
 			"colors": ["O"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3c7b219245cd6c6ee835974dd74771bc605289de-744x1039.png",
 			"variants": {
-				"OGN-162a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/6a7a0dfa952259993fa0d8998a820585ff4f81c6-744x1039.png"
+				"OGN-162a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/59e6958678f7564717c249149bd3ce2e2677346b-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -6921,7 +6924,7 @@
 			"colors": ["O"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/00ddd4d478f2e49e18a60ed67f4d1452041b7da3-744x1039.png",
 			"variants": {
-				"OGN-164a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/26e65c15e8a1ce1a9cd60d96345c7916e67e00ac-744x1039.png",
+				"OGN-164a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7f408b7e4b9f4c0b2077e7e3c4b79cf000d39729-744x1039.png",
 				"SFD-232": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a13d5473e205cb9dd8123895c58ed6ac8f19e814-744x1039.png",
 				"SFD-232*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ea35315d12a86cff8e37fa716c92dc76d9edceb8-744x1039.png",
 				"VEN-SP4": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/075f83adf06b41c42c78addd11cfc73fbdb8aabb-744x1039.png"
@@ -6949,7 +6952,7 @@
 							{
 								"costs": [
 									{
-										"type": "buffSelf",
+										"type": "buff",
 										"amount": 1
 									}
 								]
@@ -7046,7 +7049,7 @@
 							{
 								"costs": [
 									{
-										"type": "recycleSelf",
+										"type": "recycle",
 										"amount": 1
 									}
 								]
@@ -7080,14 +7083,15 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0441f70a7acc377d8cbe08559b7a2fc3139c903b-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"players": "self"
 							},
 							"conditionalsTarget": [
 								{
-									"type": "wasFacedown"
+									"type": "facedown",
+									"scope": "played"
 								}
 							],
 							"effect": {
@@ -7113,7 +7117,7 @@
 			"manaTap": 2,
 			"manaRecycle": 0,
 			"colors": ["P"],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2e7c7ad72889878e2dd5932d203814b185e74a87-744x1039.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2c3d543ab6c3809f45f3e410d59d376b4bee6de7-744x1039.png",
 			"ability": {
 				"canFacedown": true,
 				"additionalCosts": [
@@ -7610,7 +7614,7 @@
 			"manaTap": 2,
 			"manaRecycle": 0,
 			"colors": ["P"],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0c059786e89a2443221b7c0b8ca39779dcc9c755-744x1038.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/198088dda16a95186a597433c3a62e8d982e666c-744x1039.png",
 			"ability": {
 				"effects": {
 					"played": [
@@ -8077,7 +8081,7 @@
 			"colors": ["P"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e6ff9ad3d6e2b96ff76cda4c7bc75415c1cdcced-744x1039.png",
 			"variants": {
-				"OGN-193a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8fde2eeb516af55b24467569aa982037f5b67b89-744x1039.png"
+				"OGN-193a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d59acaa72a43446ab71b55e77be11c6a25f2c70b-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -8243,7 +8247,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ca8a2e11dd78dd09ad1c9ad3a23e5699254b947e-744x1039.png",
 			"variants": {
 				"OGN-197-promo": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f02161bb740972e5bb6d896ac7f0c83aa35c9b1e-744x1039.png",
-				"OGN-197a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/404a8aa0061b58611bd913b58dd01d99fdb8087d-744x1039.png",
+				"OGN-197a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d627a50f92239ae79d1d69dd3632ce24984b5d7f-744x1039.png",
 				"OGN-197b": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/33869fc90d0a78d32be079ed1fedaf0b95b2381a-1920x1080.jpg?rect=434,251,125,175"
 			},
 			"ability": {
@@ -8522,11 +8526,11 @@
 			"colors": ["P"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a7fe105f40df66525be51bd18e25506945a7b027-744x1039.png",
 			"variants": {
-				"OGN-202a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/da4c4f96081b4c0e151dba74a0ef6eae338478f0-744x1039.png"
+				"OGN-202a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/abc74c66790343cc23e6b9d3e036e84847a0cd0a-744x1039.png"
 			},
 			"ability": {
 				"effects": {
-					"onDiscard": [
+					"discarded": [
 						{
 							"initiatingPlayer": "self",
 							"effect": {
@@ -8545,7 +8549,8 @@
 										"duration": "turn"
 									}
 								]
-							}
+							},
+							"targetQuery": {}
 						}
 					]
 				}
@@ -8725,7 +8730,8 @@
 					{
 						"costs": [
 							{
-								"type": "buffSelect",
+								"type": "buff",
+								"subject": "select",
 								"amount": 1
 							}
 						],
@@ -8775,7 +8781,8 @@
 					{
 						"costs": [
 							{
-								"type": "killSelect",
+								"type": "kill",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["unit"]
 							}
@@ -8894,7 +8901,7 @@
 							{
 								"costs": [
 									{
-										"type": "killSelf",
+										"type": "kill",
 										"amount": 1
 									}
 								]
@@ -9015,7 +9022,7 @@
 							{
 								"costs": [
 									{
-										"type": "recycleSelf",
+										"type": "recycle",
 										"amount": 1
 									}
 								]
@@ -9504,7 +9511,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9718c666cbf789a572760c826d0a06b26b787ae5-744x1039.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -9588,14 +9595,15 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "buffSelect"
+											"type": "buff",
+											"subject": "select"
 										}
 									]
 								},
 								"drawMana": {
 									"amount": {
 										"payment": {
-											"cost": "buffSelect"
+											"cost": "buff"
 										}
 									}
 								}
@@ -9620,7 +9628,8 @@
 					{
 						"costs": [
 							{
-								"type": "killSelect",
+								"type": "kill",
+								"subject": "select",
 								"matching": ["unit"]
 							}
 						],
@@ -9885,7 +9894,7 @@
 			"colors": ["Y"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/39a1e121031cfb4bdb009b071ed5d70411966cd9-744x1039.png",
 			"variants": {
-				"OGN-238a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1ed0250f1d3bbbbde49b3ce1fc2e744e4da64baa-744x1039.png",
+				"OGN-238a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d875ba2f24cb181949a8e7d67403562121ed2f59-744x1039.png",
 				"VEN-184": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/92ac39878346a886129b6d339ab3d9e6c722a7eb-744x1039.png"
 			},
 			"ability": {
@@ -10146,7 +10155,7 @@
 			"colors": ["Y"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b71cf13a07074a6eccbe88ae6c74133d989cb68-744x1039.png",
 			"variants": {
-				"OGN-243a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/76a697f29d4fc3cd9a5e9a0ce79f229d26bc0c90-744x1039.png",
+				"OGN-243a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/901b198f0f684b550120150516525e87c31c819f-744x1039.png",
 				"SFD-236": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4f550f321dce06bb09bb47682d5bf2981280ea16-744x1039.png",
 				"SFD-236*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/46fc840c17925406d22703b82ad02f5eb2ab62cf-744x1039.png"
 			},
@@ -10346,11 +10355,11 @@
 			"colors": ["Y"],
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ab390d6d074c3f07abba000cc166faa1796ec464-744x1039.png",
 			"variants": {
-				"OGN-246a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/19b66f8eccd6d6e9d41048f73e44660f1cf77068-744x1039.png"
+				"OGN-246a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9e8fa6a391cc97854d705a98a39f8fe503327cff-744x1039.png"
 			},
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"targetQuery": {
 								"excludeCardTypes": ["recruit"],
@@ -10540,7 +10549,7 @@
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"players": "self"
@@ -10559,7 +10568,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -10709,23 +10718,32 @@
 								"players": "self"
 							},
 							"effect": {
+								"costs": {
+									"costs": [
+										{
+											"type": "discard",
+											"subject": "select",
+											"amount": 1
+										}
+									]
+								},
 								"zoneChanges": [
-									{
-										"to": "discard",
-										"event": "discard"
-									},
 									{
 										"to": "hand"
 									}
 								],
 								"select": {
-									"timing": "privateChoice",
+									"timing": "programmatic",
 									"query": {
+										"players": "self",
 										"source": {
-											"area": "hand"
+											"area": "discard",
+											"cards": "affectingCard"
 										}
-									},
-									"count": 1
+									}
+								},
+								"routing": {
+									"subject": "selection"
 								},
 								"optional": true
 							}
@@ -11240,7 +11258,8 @@
 									},
 									"count": 1
 								}
-							}
+							},
+							"eventMultiplicity": "perBatch"
 						}
 					]
 				}
@@ -11411,7 +11430,8 @@
 									"query": {
 										"conditional": [
 											{
-												"type": "playsFacedown"
+												"type": "facedown",
+												"scope": "canPlay"
 											}
 										],
 										"source": {
@@ -11713,7 +11733,7 @@
 											"amount": 1
 										},
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -12007,7 +12027,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3e37a8cafd836680f82c31894de7f84818ebd952-1038x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2f29ea42fb3e1c8ce05d2e82f2a2fe0d45851953-1038x744.png",
 			"ability": {
 				"effects": {
 					"hold": [
@@ -12068,7 +12088,8 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "buffSelect",
+											"type": "buff",
+											"subject": "select",
 											"amount": 1
 										}
 									]
@@ -12122,7 +12143,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0ef4890cdc3145616fcf41290a13c63b1afe4e0d-1038x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/649437d1dec8abcaae4fbbef64f06b8b679a8c2f-1038x744.png",
 			"ability": {
 				"effects": {
 					"beginning": [
@@ -12164,7 +12185,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7d99fe84c9b815463198b5dbad694759940cac12-1038x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/364af10bac81e6ffb8658b0dc0db551608d207ce-1038x744.png",
 			"ability": {
 				"effects": {
 					"combat": [
@@ -12806,7 +12827,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a0d10edf30abb6fde21f5d386e9a7db3c1b0a098-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["spell"],
@@ -13378,7 +13399,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44885d811b70621b188d9813b2b10b5cff1b81e6-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["spell"],
@@ -14065,10 +14086,13 @@
 											"type": "mana",
 											"amount": 1,
 											"multiplier": {
-												"playerStat": {
-													"stat": "playsInitiated",
-													"player": "self",
-													"window": "turn"
+												"count": {
+													"event": "played",
+													"window": "turn",
+													"query": {
+														"player": "self",
+														"stage": "initiated"
+													}
 												}
 											},
 											"minimumCost": 1
@@ -14382,7 +14406,8 @@
 							{
 								"costs": [
 									{
-										"type": "discardRecycle",
+										"type": "recycle",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["unit"]
 									}
@@ -14409,7 +14434,7 @@
 			"manaTap": 4,
 			"manaRecycle": 0,
 			"colors": ["R"],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8e49e0b83df68f37a15bf704b83475144fd9ef92-744x1039.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8fa3f1fe63392c4744152d98ff781497a4d17b74-744x1039.png",
 			"variants": {
 				"SFD-020a": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9019c449004f246de6607bf1829f4f3cabcda200-744x1039.png"
 			},
@@ -14852,7 +14877,8 @@
 							"effect": {
 								"damage": {
 									"amount": {
-										"stat": "assault",
+										"stat": "modifierAmount",
+										"modifier": "assault",
 										"card": "affectingCard"
 									}
 								},
@@ -15589,7 +15615,8 @@
 					{
 						"costs": [
 							{
-								"type": "returnToHandSelect",
+								"type": "returnToHand",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["gear"]
 							}
@@ -15679,7 +15706,7 @@
 							{
 								"costs": [
 									{
-										"type": "killSelf",
+										"type": "kill",
 										"amount": 1
 									}
 								]
@@ -16118,10 +16145,12 @@
 											"type": "mana",
 											"amount": 2,
 											"multiplier": {
-												"playerStat": {
-													"stat": "holds",
-													"player": "self",
-													"window": "turn"
+												"count": {
+													"event": "hold",
+													"window": "turn",
+													"query": {
+														"player": "self"
+													}
 												}
 											}
 										},
@@ -16130,10 +16159,12 @@
 											"amount": 1,
 											"matching": ["C"],
 											"multiplier": {
-												"playerStat": {
-													"stat": "holds",
-													"player": "self",
-													"window": "turn"
+												"count": {
+													"event": "hold",
+													"window": "turn",
+													"query": {
+														"player": "self"
+													}
 												}
 											}
 										}
@@ -16515,7 +16546,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/39071feea6d3739a834a83b1841f496bdfc3a59a-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["spell"],
@@ -16525,7 +16556,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -16984,7 +17015,7 @@
 								"modifiers": [
 									{
 										"type": "type",
-										"value": "mech"
+										"addedType": "mech"
 									}
 								]
 							}
@@ -17056,7 +17087,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c08f0b6ed24415e6a440a17931c7e2a2db3ab2cc-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["gear"],
@@ -17265,7 +17296,8 @@
 					{
 						"costs": [
 							{
-								"type": "tapLeader",
+								"type": "tap",
+								"subject": "leader",
 								"amount": 1
 							}
 						],
@@ -17870,7 +17902,7 @@
 							{
 								"costs": [
 									{
-										"type": "banishSelf",
+										"type": "banish",
 										"amount": 1
 									}
 								]
@@ -18206,7 +18238,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/556b20c8c605545f13a8990dca36586a287ebb29-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"players": "self"
@@ -18980,8 +19012,19 @@
 						{
 							"conditionalsTarget": [
 								{
-									"type": "conquersThisTurn",
-									"max": 1
+									"compare": {
+										"value": 1
+									},
+									"type": "amount",
+									"amount": {
+										"count": {
+											"event": "conquered",
+											"card": "recipient",
+											"role": "subject",
+											"window": "turn",
+											"currentObject": true
+										}
+									}
 								}
 							],
 							"effect": {
@@ -19435,14 +19478,15 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f167c95cea17981f20b767ff81c180aab8a383e2-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"players": "self"
 							},
 							"conditionalsTarget": [
 								{
-									"type": "wasFacedown"
+									"type": "facedown",
+									"scope": "played"
 								}
 							],
 							"effect": {
@@ -19465,7 +19509,7 @@
 			"manaTap": 0,
 			"manaRecycle": 1,
 			"colors": ["P"],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8fb07f0b3c0c697e324fb016f4cf7e4288aa4594-744x1039.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/08b859c0e21eba5a033f480702bcdd1045f6294b-744x1039.png",
 			"ability": {
 				"actionWindows": ["contesting"],
 				"repeatCosts": [
@@ -19759,7 +19803,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "killSelf",
+											"type": "kill",
 											"amount": 1
 										}
 									]
@@ -20295,7 +20339,8 @@
 						{
 							"conditionalsSource": [
 								{
-									"type": "wasFacedown"
+									"type": "facedown",
+									"scope": "played"
 								}
 							],
 							"effect": {
@@ -20523,7 +20568,7 @@
 											"amount": 1
 										},
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -20889,7 +20934,8 @@
 							{
 								"costs": [
 									{
-										"type": "discardRecycle",
+										"type": "recycle",
+										"subject": "select",
 										"amount": 2
 									}
 								]
@@ -21293,7 +21339,8 @@
 					{
 						"costs": [
 							{
-								"type": "killSelect",
+								"type": "kill",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["gear"]
 							}
@@ -21630,7 +21677,7 @@
 						{
 							"effect": {
 								"register": {
-									"onPlayed": [
+									"played": [
 										{
 											"duration": "turn",
 											"targetQuery": {
@@ -21730,7 +21777,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3ddc94a035d793d48987c6fe5d65fa11ea25c808-744x1039.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -21740,7 +21787,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -22207,7 +22254,8 @@
 							{
 								"costs": [
 									{
-										"type": "killSelect",
+										"type": "kill",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["unit"]
 									}
@@ -22645,7 +22693,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -23149,7 +23197,7 @@
 											"amount": 1
 										},
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -23410,16 +23458,11 @@
 						"conditionalsSource": [
 							{
 								"min": 2,
-								"type": "amount",
-								"amount": {
-									"playerStat": {
-										"stat": "chosenEnemyUnitsOrGearWithSpellsOrUnitAbilities",
-										"player": {
-											"controllerOf": "recipient"
-										},
-										"window": "turn"
-									}
-								}
+								"type": "eventCount",
+								"event": "chooseWith",
+								"sourceCardTypes": ["spell", "unit"],
+								"cardTypes": ["unit", "gear"],
+								"controller": "opponent"
 							}
 						],
 						"taps": true,
@@ -23524,7 +23567,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -23647,7 +23690,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -23660,7 +23703,7 @@
 							}
 						}
 					],
-					"onKill": [
+					"killed": [
 						{
 							"eventMultiplicity": "perBatch",
 							"targetQuery": {
@@ -23751,7 +23794,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -23857,7 +23900,8 @@
 											"amount": 1
 										},
 										{
-											"type": "returnToHandSelect",
+											"type": "returnToHand",
+											"subject": "select",
 											"amount": 1,
 											"query": {
 												"source": {
@@ -24513,7 +24557,7 @@
 							{
 								"costs": [
 									{
-										"type": "killSelf",
+										"type": "kill",
 										"amount": 1
 									}
 								]
@@ -24711,7 +24755,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8e251eed411d614de504480181b357df3f78b133-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"costsThreshold": {
 								"costs": [
@@ -24947,7 +24991,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1737d7d02cd0619a520aba258d1b40fdbb5d1129-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -24955,14 +24999,15 @@
 							},
 							"conditionalsTarget": [
 								{
-									"type": "showdownActive"
+									"type": "showdown",
+									"anywhere": true
 								}
 							],
 							"effect": {
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -25266,7 +25311,8 @@
 					{
 						"costs": [
 							{
-								"type": "hand",
+								"type": "discard",
+								"subject": "select",
 								"amount": 1
 							}
 						]
@@ -25384,8 +25430,17 @@
 						{
 							"conditionalsSource": [
 								{
-									"type": "conquersThisTurn",
-									"max": 0
+									"max": 0,
+									"type": "amount",
+									"amount": {
+										"count": {
+											"event": "conquered",
+											"card": "recipient",
+											"role": "subject",
+											"window": "turn",
+											"currentObject": true
+										}
+									}
 								}
 							],
 							"effect": {
@@ -25590,14 +25645,15 @@
 							}
 						}
 					],
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"players": "self"
 							},
 							"conditionalsTarget": [
 								{
-									"type": "wasFacedown"
+									"type": "facedown",
+									"scope": "played"
 								}
 							],
 							"effect": {
@@ -25869,10 +25925,10 @@
 					"triggerRepeat": [
 						{
 							"targetQuery": {
+								"players": "self",
 								"source": {
 									"area": "here"
-								},
-								"players": "self"
+								}
 							},
 							"effect": {
 								"triggerRepeat": {
@@ -26691,7 +26747,8 @@
 							{
 								"costs": [
 									{
-										"type": "tapSelect",
+										"type": "tap",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["unit"]
 									}
@@ -26704,7 +26761,7 @@
 								"to": {
 									"card": {
 										"from": "costSelection",
-										"cost": "tapSelect",
+										"cost": "tap",
 										"index": 0
 									}
 								}
@@ -26717,7 +26774,7 @@
 									},
 									"exclude": {
 										"from": "costSelection",
-										"cost": "tapSelect",
+										"cost": "tap",
 										"index": 0
 									}
 								},
@@ -27206,7 +27263,7 @@
 						{
 							"effect": {
 								"register": {
-									"onPlayed": [
+									"played": [
 										{
 											"duration": "turn",
 											"targetQuery": {
@@ -27335,7 +27392,7 @@
 			},
 			"ability": {
 				"effects": {
-					"onStun": [
+					"stunned": [
 						{
 							"targetQuery": {
 								"players": "opponent",
@@ -27482,23 +27539,6 @@
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
-						{
-							"targetQuery": {
-								"cardTypes": [["unit", "token"]],
-								"players": "self"
-							},
-							"effect": {
-								"modifiers": [
-									{
-										"type": "strength",
-										"amount": 1,
-										"duration": "turn"
-									}
-								]
-							}
-						}
-					],
 					"passiveModifiers": [
 						{
 							"targetQuery": {
@@ -27512,6 +27552,23 @@
 								"modifiers": [
 									{
 										"type": "tank"
+									}
+								]
+							}
+						}
+					],
+					"played": [
+						{
+							"targetQuery": {
+								"cardTypes": [["unit", "token"]],
+								"players": "self"
+							},
+							"effect": {
+								"modifiers": [
+									{
+										"type": "strength",
+										"amount": 1,
+										"duration": "turn"
 									}
 								]
 							}
@@ -28060,7 +28117,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/60fb267f2d0cd16714d35a0eefd0d5864304102b-744x1039.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -28335,7 +28392,7 @@
 									"count": 1
 								},
 								"register": {
-									"onKill": [
+									"killed": [
 										{
 											"duration": "turn",
 											"consumes": true,
@@ -28401,16 +28458,8 @@
 									"compare": {
 										"value": 2
 									},
-									"type": "amount",
-									"amount": {
-										"playerStat": {
-											"stat": "drawn",
-											"player": {
-												"controllerOf": "recipient"
-											},
-											"window": "turn"
-										}
-									}
+									"type": "eventCount",
+									"event": "onDraw"
 								}
 							]
 						}
@@ -29188,7 +29237,8 @@
 							{
 								"costs": [
 									{
-										"type": "hand",
+										"type": "discard",
+										"subject": "select",
 										"amount": 1
 									}
 								]
@@ -29909,9 +29959,7 @@
 									"count": 2
 								}
 							}
-						}
-					],
-					"onPlayed": [
+						},
 						{
 							"targetQuery": {
 								"cardTypes": ["dragon"],
@@ -30244,7 +30292,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/64067ebdbe3140e9a458da7ecf7253a5fae9a31b-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -31268,7 +31316,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/99845de971eb165c7a6bb424050cd9a29b45b548-744x1039.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -31481,7 +31529,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -31671,7 +31719,7 @@
 							{
 								"costs": [
 									{
-										"type": "killSelf",
+										"type": "kill",
 										"amount": 1
 									}
 								]
@@ -32000,7 +32048,8 @@
 						{
 							"conditionalsSource": [
 								{
-									"type": "wasFacedown"
+									"type": "facedown",
+									"scope": "played"
 								}
 							],
 							"turnPlayer": "self",
@@ -32052,7 +32101,8 @@
 					{
 						"costs": [
 							{
-								"type": "killSelect",
+								"type": "kill",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["unit"]
 							}
@@ -32288,7 +32338,7 @@
 					}
 				],
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"sourceArea": "site",
 							"usage": "oncePerTurn",
@@ -32330,11 +32380,6 @@
 								"players": "self",
 								"cardTypes": ["spell"]
 							},
-							"conditionalsSource": [
-								{
-									"type": "showdown"
-								}
-							],
 							"effect": {
 								"modifiers": [
 									{
@@ -32354,7 +32399,12 @@
 										}
 									}
 								]
-							}
+							},
+							"conditionalsSource": [
+								{
+									"type": "showdown"
+								}
+							]
 						}
 					]
 				}
@@ -32493,7 +32543,7 @@
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["spell"],
@@ -32533,7 +32583,7 @@
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"sourceArea": "site",
 							"targetQuery": {
@@ -32976,7 +33026,7 @@
 							{
 								"costs": [
 									{
-										"type": "killSelf",
+										"type": "kill",
 										"amount": 1
 									}
 								]
@@ -33263,7 +33313,8 @@
 					{
 						"costs": [
 							{
-								"type": "killSelect",
+								"type": "kill",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["bird", "cat", "dog", "poro"]
 							}
@@ -33483,7 +33534,8 @@
 					{
 						"costs": [
 							{
-								"type": "killSelect",
+								"type": "kill",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["unit"]
 							}
@@ -33624,7 +33676,8 @@
 					{
 						"costs": [
 							{
-								"type": "killSelect",
+								"type": "kill",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["unit"],
 								"conditional": [
@@ -33674,7 +33727,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d167f4e37714f0f8983fce16a9c657bc7ce39642-744x1039.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"conditionalsSource": [
 								{
@@ -33828,7 +33881,7 @@
 											"modifiers": [
 												{
 													"type": "type",
-													"value": "bird"
+													"addedType": "bird"
 												}
 											]
 										},
@@ -33836,7 +33889,7 @@
 											"modifiers": [
 												{
 													"type": "type",
-													"value": "cat"
+													"addedType": "cat"
 												}
 											]
 										},
@@ -33844,7 +33897,7 @@
 											"modifiers": [
 												{
 													"type": "type",
-													"value": "dog"
+													"addedType": "dog"
 												}
 											]
 										},
@@ -33852,7 +33905,7 @@
 											"modifiers": [
 												{
 													"type": "type",
-													"value": "poro"
+													"addedType": "poro"
 												}
 											]
 										}
@@ -34084,11 +34137,11 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d1e6947cf43a19488a2c31f71a4887aa0423a966-744x1039.png",
 			"variants": {
 				"UNL-226": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/47f10693258104e9373396165e335014bf5783a2-744x1039.png",
-				"UNL-226*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/94fb0a4944da2427ce615dd2c311a2c9bc781fd2-744x1039.png"
+				"UNL-226*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/44d426cd5bd3f111e54f0c7084a7375071265306-744x1039.png"
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"players": "self",
@@ -34295,11 +34348,11 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
 			"variants": {
 				"UNL-227": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1f80a016015ebc77bd3d23ce471e364d70698279-744x1039.png",
-				"UNL-227*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9bfffdcab9899c4b0d94ab31d138edd7d2f8e4f1-744x1039.png"
+				"UNL-227*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/aec0e73d9c42076c86185836068ba40ab0b1e78e-744x1039.png"
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -34392,7 +34445,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8ca1bfde8d898a11a6abc73bbab8fc7092b0dcb4-744x1039.png",
 			"variants": {
 				"UNL-228": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b4095d98aff998fda5a08d4c32e97a2a66ccf1e6-744x1039.png",
-				"UNL-228*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/75ff8f0b0a4ea110dd4af5b14c23da804481387a-744x1039.png"
+				"UNL-228*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0ab188b53f256bf32961123d149d36c0ead5dbd8-744x1039.png"
 			},
 			"ability": {
 				"activatableEffects": [
@@ -34531,7 +34584,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b52fca3d644599008c4b1a67ffd359a9f9c4d8d7-744x1039.png",
 			"variants": {
 				"UNL-229": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/08c48ad82381bb5830a0b413d7a2f25dd2b20d76-744x1039.png",
-				"UNL-229*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0febae9c611339d9ed65c7ebe43237b5ec42c9a3-744x1039.png"
+				"UNL-229*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9c4c7ac5d663afbd66c13fd9e4e308bbc13ded05-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -34559,7 +34612,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -34682,7 +34735,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
 			"variants": {
 				"UNL-230": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5099aa2938091dfcc54277877e320a7f83aeeec1-744x1039.png",
-				"UNL-230*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8d270600e9ec7472cbb51eb56ad0799b7be38c7b-744x1039.png"
+				"UNL-230*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2c346c3688d4955a43dad56a9548e480a5145e5a-744x1039.png"
 			},
 			"ability": {
 				"activatableEffects": [
@@ -34791,7 +34844,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ed9af55066593b4ee738b9529b847f2f738078e0-744x1039.png",
 			"variants": {
 				"UNL-231": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/557e41d84ac36ffa2bf805deda159f45e0a815f9-744x1039.png",
-				"UNL-231*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ebc612b2bf6003be8019930e059f0ac119997bc8-744x1039.png"
+				"UNL-231*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7aa8f19677263a8e43e919c08b1c30b03f8c5275-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -35014,7 +35067,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
 			"variants": {
 				"UNL-232": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d044ea46fa38cff80c39fdb0b890dd7226c22b89-744x1039.png",
-				"UNL-232*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/748c7cb9574c8805d7fdbaba0f2471af06cceae3-744x1039.png"
+				"UNL-232*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/458edbff83f54275e6a016199f3aac1fdbdedf28-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -35027,7 +35080,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -35123,7 +35176,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a2ca02d26c1e95db03690729bd31113bda7e4140-744x1039.png",
 			"variants": {
 				"UNL-233": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d200178cde5075990f7ca1856675d02c4c2538be-744x1039.png",
-				"UNL-233*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/76283fb4384cf39408489f35d00827e0d5b1f9bb-744x1039.png"
+				"UNL-233*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/098e80560c1fb5e3792375559631af2c66bfe908-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -35136,7 +35189,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -35157,7 +35210,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -35276,7 +35329,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
 			"variants": {
 				"UNL-234": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8bd4006c34aa020211e501e3cb7ee14ab5b4c41f-744x1039.png",
-				"UNL-234*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9782a99fcb36b09adc5d97cdc29595682f26220d-744x1039.png"
+				"UNL-234*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/3cd6320dd2bbdcc047695d4eb6b758e84c420096-744x1039.png"
 			},
 			"ability": {
 				"activatableEffects": [
@@ -35292,7 +35345,8 @@
 								],
 								"conditionals": [
 									{
-										"type": "showdownActive"
+										"type": "showdown",
+										"anywhere": true
 									}
 								]
 							}
@@ -35423,7 +35477,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c17d29602d61d6702372fec4db44c6fb2a29e8a2-744x1039.png",
 			"variants": {
 				"UNL-235": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/656450f89be4dc253438a4e0af7f7638ed5f90b2-744x1039.png",
-				"UNL-235*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/78a3153e914b2124cdc918f3134a8087b342caf7-744x1039.png"
+				"UNL-235*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d32d4fd8a7b015a2d72e32f2493d6844e48dc697-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -35436,11 +35490,12 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "hand",
+											"type": "discard",
+											"subject": "select",
 											"amount": 1
 										},
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -35492,11 +35547,12 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "hand",
+											"type": "discard",
+											"subject": "select",
 											"amount": 1
 										},
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -35615,7 +35671,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png",
 			"variants": {
 				"UNL-236": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ffed0102adcae6fe01d173042487ea85ebe899bc-744x1039.png",
-				"UNL-236*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e3bff5dc4489376697823d056b42eba7b90566b6-744x1039.png"
+				"UNL-236*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f7ff3a2d7c5e5676ceac2a6fbee8d2573316a5da-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -35761,7 +35817,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ee1393b9bace7bfea4e87405b793bb5462305ed0-744x1039.png",
 			"variants": {
 				"UNL-237": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/41321ddb3b1c63492285d1c3d067ee42ade502e4-744x1039.png",
-				"UNL-237*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/c2b3ae8c4beac316128a8b7b1704a221abedec8e-744x1039.png"
+				"UNL-237*": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0d25b83f512715dedffa08baf18c8398e2e7135c-744x1039.png"
 			},
 			"ability": {
 				"effects": {
@@ -35881,7 +35937,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7447b04d1e78192509e89e5ff3556368ea5c471a-1039x744.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["spell"]
@@ -36057,7 +36113,8 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "killSelect",
+											"type": "kill",
+											"subject": "select",
 											"amount": 1,
 											"query": {
 												"source": {
@@ -36145,7 +36202,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a7905fb94abe453f05a4108cf5424fd1ca50f6de-1039x744.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"costsThreshold": {
 								"costs": [
@@ -36310,7 +36367,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0c4fe88ffb5c1b02b58b2c6b4f02de441ac451d6-1039x744.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"usage": "oncePerTurn",
 							"targetQuery": {
@@ -36432,7 +36489,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/4191aa2fda9e754a7f5421edc94bd829f5795650-1039x744.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -37050,7 +37107,8 @@
 							{
 								"costs": [
 									{
-										"type": "hand",
+										"type": "discard",
+										"subject": "select",
 										"amount": 1
 									}
 								]
@@ -37078,7 +37136,8 @@
 					{
 						"costs": [
 							{
-								"type": "hand",
+								"type": "discard",
+								"subject": "select",
 								"amount": 1
 							}
 						],
@@ -37985,7 +38044,8 @@
 					{
 						"costs": [
 							{
-								"type": "hand",
+								"type": "discard",
+								"subject": "select",
 								"amount": 1
 							}
 						],
@@ -39232,7 +39292,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"sourceArea": "site",
 							"targetQuery": {
@@ -39256,20 +39316,24 @@
 								}
 							],
 							"effect": {
-								"passiveModifiers": [
-									{
-										"type": "mana",
-										"amount": 2,
-										"duration": "turn",
-										"consumes": true
+								"modifierGrant": {
+									"query": {
+										"players": "self"
 									},
-									{
-										"type": "manaRecycle",
-										"amount": 2,
-										"duration": "turn",
-										"consumes": true
-									}
-								]
+									"modifiers": [
+										{
+											"type": "mana",
+											"amount": 2
+										},
+										{
+											"type": "manaRecycle",
+											"amount": 2
+										}
+									],
+									"uses": 1,
+									"consumeOn": "finalized",
+									"duration": "turn"
+								}
 							}
 						}
 					]
@@ -39817,7 +39881,7 @@
 							{
 								"costs": [
 									{
-										"type": "disenhanceSelf",
+										"type": "disenhance",
 										"amount": 1
 									}
 								]
@@ -40122,7 +40186,8 @@
 							{
 								"costs": [
 									{
-										"type": "hand",
+										"type": "discard",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["gear"]
 									}
@@ -40269,7 +40334,7 @@
 			},
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"usage": "oncePerTurn",
 							"targetQuery": {
@@ -40455,7 +40520,8 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "killSelect",
+											"type": "kill",
+											"subject": "select",
 											"amount": 3,
 											"query": {
 												"players": "team",
@@ -40518,9 +40584,7 @@
 								},
 								"optional": true
 							}
-						}
-					],
-					"onPlayed": [
+						},
 						{
 							"usage": "oncePerTurn",
 							"targetQuery": {
@@ -41760,7 +41824,7 @@
 							{
 								"costs": [
 									{
-										"type": "disenhanceSelf",
+										"type": "disenhance",
 										"amount": 1
 									}
 								]
@@ -42404,7 +42468,8 @@
 						{
 							"conditionalsSource": [
 								{
-									"type": "wasFacedown"
+									"type": "facedown",
+									"scope": "played"
 								}
 							],
 							"effect": {
@@ -42564,7 +42629,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["gear"],
@@ -42574,7 +42639,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "banishSelf",
+											"type": "banish",
 											"amount": 1
 										}
 									]
@@ -42965,9 +43030,6 @@
 										}
 									}
 								}
-							},
-							"targetQuery": {
-								"players": "self"
 							}
 						}
 					],
@@ -43149,7 +43211,8 @@
 							{
 								"costs": [
 									{
-										"type": "hand",
+										"type": "discard",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["spell"]
 									}
@@ -43733,7 +43796,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/d70352ba57ae548c405614ec6ba2bb17d7a19a44-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -43869,7 +43932,8 @@
 							{
 								"costs": [
 									{
-										"type": "killSelect",
+										"type": "kill",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["unit"]
 									}
@@ -43910,16 +43974,10 @@
 						"conditionalsSource": [
 							{
 								"min": 1,
-								"type": "amount",
-								"amount": {
-									"playerStat": {
-										"stat": "chosenEnemyUnits",
-										"player": {
-											"controllerOf": "recipient"
-										},
-										"window": "turn"
-									}
-								}
+								"type": "eventCount",
+								"event": "chooseWith",
+								"cardTypes": ["unit"],
+								"controller": "opponent"
 							}
 						],
 						"usage": "oncePerTurn",
@@ -44389,7 +44447,7 @@
 							{
 								"costs": [
 									{
-										"type": "disenhanceSelf",
+										"type": "disenhance",
 										"amount": 1
 									}
 								]
@@ -44852,7 +44910,7 @@
 								"modifiers": [
 									{
 										"type": "type",
-										"value": "copy"
+										"addedType": "copy"
 									}
 								]
 							}
@@ -45269,7 +45327,7 @@
 							{
 								"costs": [
 									{
-										"type": "disenhanceSelf",
+										"type": "disenhance",
 										"amount": 1
 									}
 								]
@@ -45380,7 +45438,7 @@
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit", "gear"],
@@ -45400,7 +45458,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -45429,7 +45487,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -45517,7 +45575,7 @@
 												"subject": "previousSelection"
 											},
 											"register": {
-												"onKill": [
+												"killed": [
 													{
 														"duration": "turn",
 														"consumes": true,
@@ -45539,7 +45597,7 @@
 									}
 								},
 								"register": {
-									"onKill": [
+									"killed": [
 										{
 											"duration": "turn",
 											"consumes": true,
@@ -45864,7 +45922,7 @@
 			},
 			"ability": {
 				"effects": {
-					"onEnhance": [
+					"enhanced": [
 						{
 							"targetQuery": {
 								"players": "self",
@@ -45883,7 +45941,7 @@
 							{
 								"costs": [
 									{
-										"type": "disenhanceSelf",
+										"type": "disenhance",
 										"amount": 1
 									}
 								]
@@ -46010,7 +46068,7 @@
 			},
 			"ability": {
 				"effects": {
-					"onEnhance": [
+					"enhanced": [
 						{
 							"targetQuery": {
 								"players": "self",
@@ -46029,7 +46087,7 @@
 							{
 								"costs": [
 									{
-										"type": "disenhanceSelf",
+										"type": "disenhance",
 										"amount": 1
 									}
 								]
@@ -46170,7 +46228,7 @@
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetNotFromArea": "hand",
 							"targetQuery": {
@@ -46188,7 +46246,7 @@
 							{
 								"costs": [
 									{
-										"type": "disenhanceSelf",
+										"type": "disenhance",
 										"amount": 1
 									}
 								]
@@ -46301,7 +46359,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/94558ee0292d92126829036d32495cbf702e5391-1039x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/669ab63447b1685d1f7728b0eecc96f60341a26f-1039x744.png",
 			"ability": {
 				"effects": {
 					"canPlayTo": [
@@ -46341,7 +46399,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/075d4b78c065a96845ac978c86af3a3349cb5501-1039x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5674bc5bbc98d1beede71c091a80fbb71e48993d-1039x744.png",
 			"ability": {
 				"effects": {
 					"passiveModifiers": [
@@ -46377,7 +46435,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/afef083faa1f3813e5744a552c9873c798bedfd5-1039x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ca5dc30345a7565af358955e6a8a3b131fce6b34-1039x744.png",
 			"ability": {
 				"effects": {
 					"passiveModifiers": [
@@ -46387,13 +46445,9 @@
 								"source": {
 									"area": "here"
 								},
-								"players": "all"
+								"players": "all",
+								"hasModifier": "tank"
 							},
-							"conditionalsTarget": [
-								{
-									"type": "tank"
-								}
-							],
 							"effect": {
 								"modifiers": [
 									{
@@ -46416,7 +46470,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/55f6fec944c489010464cb554c4661d94518fa75-1039x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7b85c2ce82f989c8a2add83a1d69f02d60549c4c-1039x744.png",
 			"ability": {
 				"effects": {
 					"onCosts": [
@@ -46441,7 +46495,8 @@
 									],
 									"conditionals": [
 										{
-											"type": "showdownActive"
+											"type": "showdown",
+											"anywhere": true
 										}
 									]
 								}
@@ -46460,7 +46515,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/0cc432b51e80d1734529ef323e601e62e202c2b1-1039x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/332a4222d06bbf62112cf6ec2e0dddd30a2f8e75-1039x744.png",
 			"ability": {
 				"effects": {
 					"onCosts": [
@@ -46504,7 +46559,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a994ae712cdefcbdaf263fbb6ab0723d0f678e99-1039x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/26fb2b4f8390050f3b94fc9c854f92309ddc97bd-1039x744.png",
 			"ability": {
 				"effects": {
 					"conquered": [
@@ -46549,7 +46604,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/47402ed9d5eebb9e38176315bdaf1a556845eef7-1039x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/e1008408d8e01e850740d8a594600318955249b3-1039x744.png",
 			"ability": {
 				"effects": {
 					"onCosts": [
@@ -46636,7 +46691,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/635a3a0b724a2cfc11938ecbc1d8abddd89d3436-1039x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a79f17d59adb611a2af8f2c0c97176396a9b6d42-1039x744.png",
 			"ability": {
 				"effects": {
 					"hold": [
@@ -46670,7 +46725,7 @@
 			"manaTap": 0,
 			"manaRecycle": 0,
 			"colors": [],
-			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5521aac82f036f1070326c743a9f653955d67bb9-1039x744.png",
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2d6a58b357d4233253d2dc620856669a986fa1c7-1039x744.png",
 			"ability": {
 				"effects": {
 					"combat": [
@@ -47007,13 +47062,13 @@
 							"effect": {
 								"select": {
 									"query": {
-										"cardTypes": ["battlefield"],
 										"players": "opponent",
-										"includeSites": true,
+										"source": {
+											"area": "faceUp"
+										},
 										"siteControl": true,
 										"conditional": [
 											{
-												"min": 1,
 												"type": "amount",
 												"amount": {
 													"count": {
@@ -47030,7 +47085,9 @@
 													}
 												}
 											}
-										]
+										],
+										"cardTypes": ["battlefield"],
+										"includeSites": true
 									},
 									"count": 1
 								},
@@ -47039,8 +47096,8 @@
 								},
 								"spawn": {
 									"name": "recruit",
-									"count": 3,
-									"to": "here"
+									"to": "here",
+									"count": 3
 								}
 							}
 						}
@@ -47157,9 +47214,7 @@
 									"count": 1
 								}
 							}
-						}
-					],
-					"onPlayed": [
+						},
 						{
 							"sourceArea": "discard",
 							"targetQuery": {
@@ -47222,7 +47277,8 @@
 					{
 						"costs": [
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"source": {
@@ -47233,7 +47289,8 @@
 								}
 							},
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"players": "team",
@@ -47264,7 +47321,7 @@
 											"source": {
 												"cards": {
 													"from": "costSelection",
-													"cost": "revealSelect"
+													"cost": "reveal"
 												}
 											},
 											"includeSource": true
@@ -47449,7 +47506,8 @@
 					{
 						"costs": [
 							{
-								"type": "killSelect",
+								"type": "kill",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["unit", "gear"]
 							}
@@ -47665,7 +47723,8 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "killSelect",
+											"type": "kill",
+											"subject": "select",
 											"amount": 1,
 											"query": {
 												"players": "team",
@@ -47863,7 +47922,8 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "killSelect",
+											"type": "kill",
+											"subject": "select",
 											"amount": 1,
 											"matching": ["unit"]
 										}
@@ -47920,7 +47980,8 @@
 							{
 								"costs": [
 									{
-										"type": "hand",
+										"type": "discard",
+										"subject": "select",
 										"amount": 1
 									}
 								]
@@ -47992,7 +48053,8 @@
 							{
 								"costs": [
 									{
-										"type": "killSelect",
+										"type": "kill",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["gear"]
 									}
@@ -48014,7 +48076,8 @@
 							{
 								"costs": [
 									{
-										"type": "killSelect",
+										"type": "kill",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["unit"]
 									}
@@ -48065,8 +48128,8 @@
 						{
 							"targetQuery": {},
 							"eventSourceQuery": {
-								"players": "team",
-								"cardTypes": ["gear"]
+								"cardTypes": ["gear"],
+								"players": "team"
 							},
 							"effect": {
 								"modifiers": [
@@ -48305,7 +48368,8 @@
 					{
 						"costs": [
 							{
-								"type": "tapSelect",
+								"type": "tap",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["unit"]
 							}
@@ -48354,7 +48418,8 @@
 					{
 						"costs": [
 							{
-								"type": "tapSelect",
+								"type": "tap",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["unit"]
 							}
@@ -48394,7 +48459,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/776973101613a15a7d0a2fc90587d19098ecc894-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"players": "self"
@@ -48482,7 +48547,8 @@
 					{
 						"costs": [
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"source": {
@@ -48493,7 +48559,8 @@
 								}
 							},
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"players": "team",
@@ -48553,7 +48620,7 @@
 														"source": {
 															"cards": {
 																"from": "costSelection",
-																"cost": "revealSelect"
+																"cost": "reveal"
 															}
 														},
 														"includeSource": true
@@ -48736,7 +48803,8 @@
 							{
 								"costs": [
 									{
-										"type": "tapSelect",
+										"type": "tap",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["unit"],
 										"conditional": [
@@ -48773,7 +48841,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/fc59661dfc70a1fdb393d795c90779a2b5661609-744x1039.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -48928,7 +48996,7 @@
 							}
 						}
 					],
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -49133,7 +49201,7 @@
 											"costs": {
 												"costs": [
 													{
-														"type": "buffSelf",
+														"type": "buff",
 														"amount": 1
 													}
 												]
@@ -49159,7 +49227,7 @@
 											"costs": {
 												"costs": [
 													{
-														"type": "buffSelf",
+														"type": "buff",
 														"amount": 1
 													}
 												]
@@ -49289,7 +49357,8 @@
 									{
 										"type": "shield",
 										"amount": {
-											"stat": "shield",
+											"stat": "modifierAmount",
+											"modifier": "shield",
 											"card": "recipient"
 										},
 										"duration": "turn"
@@ -49382,7 +49451,7 @@
 						{
 							"effect": {
 								"register": {
-									"onPlayed": [
+									"played": [
 										{
 											"duration": "turn",
 											"targetQuery": {
@@ -49568,7 +49637,8 @@
 					{
 						"costs": [
 							{
-								"type": "returnToHandSelect",
+								"type": "returnToHand",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["unit"]
 							}
@@ -49868,7 +49938,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/9558ced7593f5a26911eb6e1393aae3289842e20-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"players": "self"
@@ -49990,7 +50060,8 @@
 					{
 						"costs": [
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"source": {
@@ -50000,7 +50071,8 @@
 								}
 							},
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"players": "team",
@@ -50025,7 +50097,7 @@
 										"stat": "manaRecycle",
 										"card": {
 											"from": "costSelection",
-											"cost": "revealSelect",
+											"cost": "reveal",
 											"index": 0
 										}
 									}
@@ -50036,7 +50108,7 @@
 										"stat": "manaRecycle",
 										"card": {
 											"from": "costSelection",
-											"cost": "revealSelect",
+											"cost": "reveal",
 											"index": 0
 										}
 									},
@@ -50068,7 +50140,7 @@
 											"source": {
 												"cards": {
 													"from": "costSelection",
-													"cost": "revealSelect"
+													"cost": "reveal"
 												}
 											},
 											"includeSource": true
@@ -50099,7 +50171,8 @@
 					{
 						"costs": [
 							{
-								"type": "returnToHandSelect",
+								"type": "returnToHand",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["unit"]
 							}
@@ -50218,27 +50291,27 @@
 					],
 					"passiveModifiers": [
 						{
-							"conditionalsSource": [
-								{
-									"type": "showdown"
-								}
-							],
 							"targetQuery": {
-								"players": "self",
-								"cardTypes": ["spell"]
+								"cardTypes": ["spell"],
+								"players": "self"
 							},
 							"effect": {
 								"modifiers": [
 									{
 										"type": "actionWindows",
-										"value": "contesting"
+										"actionWindow": "contesting"
 									},
 									{
 										"type": "actionWindows",
-										"value": "response"
+										"actionWindow": "response"
 									}
 								]
-							}
+							},
+							"conditionalsSource": [
+								{
+									"type": "showdown"
+								}
+							]
 						}
 					]
 				}
@@ -50415,7 +50488,8 @@
 					{
 						"costs": [
 							{
-								"type": "returnToHandSelect",
+								"type": "returnToHand",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["gear"]
 							}
@@ -50442,7 +50516,7 @@
 											"stat": "mana",
 											"card": {
 												"from": "costSelection",
-												"cost": "returnToHandSelect",
+												"cost": "returnToHand",
 												"index": 0
 											}
 										},
@@ -50619,16 +50693,6 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/5e0646270d27f9fa78f4c3a637695e5cdeb8ee67-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
-						{
-							"targetQuery": {
-								"players": "self"
-							},
-							"effect": {
-								"draw": 2
-							}
-						}
-					],
 					"onDraw": [
 						{
 							"initiatingPlayer": "self",
@@ -50675,6 +50739,16 @@
 										}
 									}
 								}
+							}
+						}
+					],
+					"played": [
+						{
+							"targetQuery": {
+								"players": "self"
+							},
+							"effect": {
+								"draw": 2
 							}
 						}
 					]
@@ -51003,7 +51077,8 @@
 					{
 						"costs": [
 							{
-								"type": "returnToHandSelect",
+								"type": "returnToHand",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["gear"]
 							}
@@ -51102,7 +51177,8 @@
 							"effect": {
 								"damage": {
 									"amount": {
-										"stat": "shield",
+										"stat": "modifierAmount",
+										"modifier": "shield",
 										"card": "affectingCard"
 									}
 								},
@@ -51184,10 +51260,15 @@
 											"type": "mana",
 											"amount": 2,
 											"multiplier": {
-												"playerStat": {
-													"stat": "conquers",
-													"player": "self",
-													"window": "turn"
+												"count": {
+													"event": "conquered",
+													"window": "turn",
+													"query": {
+														"player": "self",
+														"subject": {
+															"cardTypes": ["battlefield"]
+														}
+													}
 												}
 											}
 										}
@@ -51228,6 +51309,13 @@
 					"played": [
 						{
 							"effect": {
+								"modifiers": [
+									{
+										"type": "strength",
+										"amount": 3,
+										"duration": "turn"
+									}
+								],
 								"select": {
 									"query": {
 										"cardTypes": ["unit"],
@@ -51238,38 +51326,29 @@
 									},
 									"count": 1
 								},
-								"modifiers": [
-									{
-										"type": "strength",
-										"amount": 3,
-										"duration": "turn"
-									}
-								],
 								"flow": {
 									"sequence": {
 										"effect": {
-											"requirements": {
-												"cards": {
-													"query": {
-														"source": {
-															"cards": "effectSource"
-														},
-														"conditional": [
-															{
-																"type": "wasFacedown"
-															}
-														],
-														"includeSource": true
-													}
-												}
-											},
 											"zoneChanges": [
 												{
 													"to": "mainDeck"
 												}
 											],
-											"routing": {
-												"subject": "effectSource"
+											"requirements": {
+												"cards": {
+													"query": {
+														"conditional": [
+															{
+																"type": "facedown",
+																"scope": "played"
+															}
+														],
+														"source": {
+															"cards": "affectingCard"
+														},
+														"includeSource": true
+													}
+												}
 											}
 										}
 									}
@@ -51297,7 +51376,8 @@
 						"chooseOne": true,
 						"costs": [
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"cardTypes": ["unit"],
@@ -51307,7 +51387,8 @@
 								}
 							},
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"cardTypes": ["unit"],
@@ -51333,7 +51414,7 @@
 												"source": {
 													"cards": {
 														"from": "costSelection",
-														"cost": "revealSelect"
+														"cost": "reveal"
 													}
 												}
 											},
@@ -51348,7 +51429,7 @@
 										"stat": "strength",
 										"card": {
 											"from": "costSelection",
-											"cost": "revealSelect",
+											"cost": "reveal",
 											"index": 0
 										}
 									}
@@ -51486,17 +51567,17 @@
 					"combat": [
 						{
 							"effect": {
+								"damage": {
+									"amount": {
+										"stat": "attack",
+										"card": "affectingCard"
+									}
+								},
 								"targetQuery": {
 									"cardTypes": ["unit"],
 									"players": "opponent",
 									"source": {
 										"area": "here"
-									}
-								},
-								"damage": {
-									"amount": {
-										"stat": "strength",
-										"card": "effectSource"
 									}
 								}
 							}
@@ -51661,7 +51742,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7d027f4e30df4f7141799709f9fb785835adefed-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"cardTypes": ["unit"],
@@ -51693,11 +51774,12 @@
 									}
 								}
 							],
+							"initiatingPlayer": "self",
 							"effect": {
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										}
 									]
@@ -51724,14 +51806,15 @@
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"targetQuery": {
 								"players": "self"
 							},
 							"conditionalsTarget": [
 								{
-									"type": "wasFacedown"
+									"type": "facedown",
+									"scope": "played"
 								}
 							],
 							"effect": {
@@ -51779,14 +51862,14 @@
 					"passiveModifiers": [
 						{
 							"targetQuery": {
-								"players": "self",
-								"cardTypes": [["gear", "deploy"]]
+								"cardTypes": [["gear", "deploy"]],
+								"players": "self"
 							},
 							"effect": {
 								"modifiers": [
 									{
 										"type": "actionWindows",
-										"value": "contesting"
+										"actionWindow": "contesting"
 									}
 								]
 							}
@@ -52092,10 +52175,6 @@
 								"select": {
 									"query": {
 										"cardTypes": ["unit"],
-										"players": "opponent",
-										"source": {
-											"area": "inPlay"
-										},
 										"conditional": [
 											{
 												"min": 1,
@@ -52110,7 +52189,11 @@
 													}
 												}
 											}
-										]
+										],
+										"players": "opponent",
+										"source": {
+											"area": "inPlay"
+										}
 									},
 									"count": 1
 								}
@@ -52184,7 +52267,8 @@
 												},
 												"conditional": [
 													{
-														"type": "wasFacedown"
+														"type": "facedown",
+														"scope": "played"
 													}
 												],
 												"includeSource": true
@@ -52448,7 +52532,8 @@
 					{
 						"costs": [
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"source": {
@@ -52456,14 +52541,16 @@
 									},
 									"conditional": [
 										{
-											"type": "playsFacedown"
+											"type": "facedown",
+											"scope": "canPlay"
 										}
 									],
 									"exclude": "effectSource"
 								}
 							},
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"players": "team",
@@ -52472,7 +52559,8 @@
 									},
 									"conditional": [
 										{
-											"type": "playsFacedown"
+											"type": "facedown",
+											"scope": "canPlay"
 										}
 									],
 									"exclude": "effectSource"
@@ -52502,7 +52590,7 @@
 											"source": {
 												"cards": {
 													"from": "costSelection",
-													"cost": "revealSelect"
+													"cost": "reveal"
 												}
 											},
 											"includeSource": true
@@ -52883,17 +52971,18 @@
 					"hold": [
 						{
 							"effect": {
+								"addPoints": 1,
 								"requirements": {
 									"cards": {
 										"query": {
 											"source": {
 												"area": "here"
 											},
-											"isFacedown": true
+											"isFacedown": true,
+											"includeSource": true
 										}
 									}
-								},
-								"addPoints": 1
+								}
 							}
 						}
 					]
@@ -53049,7 +53138,8 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "killSelect",
+											"type": "kill",
+											"subject": "select",
 											"amount": 1,
 											"matching": ["gear"]
 										}
@@ -53174,7 +53264,8 @@
 							{
 								"costs": [
 									{
-										"type": "tapSelect",
+										"type": "tap",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["unit"]
 									}
@@ -53499,7 +53590,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/ee50fbf5e902e7109a3d54b417edc440b5a37198-744x1039.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"sourceArea": "discard",
 							"targetQuery": {
@@ -53804,7 +53895,8 @@
 					{
 						"costs": [
 							{
-								"type": "killSelect",
+								"type": "kill",
+								"subject": "select",
 								"amount": 1,
 								"matching": ["unit"]
 							}
@@ -53875,7 +53967,8 @@
 						"chooseOne": true,
 						"costs": [
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"conditional": [
@@ -53894,7 +53987,8 @@
 								}
 							},
 							{
-								"type": "revealSelect",
+								"type": "reveal",
+								"subject": "select",
 								"amount": 1,
 								"query": {
 									"conditional": [
@@ -53929,7 +54023,7 @@
 												"source": {
 													"cards": {
 														"from": "costSelection",
-														"cost": "revealSelect"
+														"cost": "reveal"
 													}
 												}
 											},
@@ -53958,7 +54052,7 @@
 												"source": {
 													"cards": {
 														"from": "costSelection",
-														"cost": "revealSelect"
+														"cost": "reveal"
 													}
 												}
 											},
@@ -54102,7 +54196,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/eb04c39763de8fb8e56153d1f0e4f799e15dced9-744x1039.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"targetQuery": {
 								"cardTypes": ["gear"],
@@ -54147,7 +54241,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/127c2700ee4e2557dfd463ed84c45f4600ad9723-744x1039.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"eventMultiplicity": "perBatch",
 							"targetQuery": {
@@ -54392,7 +54486,7 @@
 												{
 													"costs": [
 														{
-															"type": "killSelf",
+															"type": "kill",
 															"amount": 1
 														}
 													]
@@ -54434,23 +54528,24 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "hand",
+											"type": "discard",
+											"subject": "select",
 											"amount": 1
 										}
 									]
 								},
-								"optional": true,
+								"kills": true,
 								"select": {
 									"query": {
+										"cardTypes": ["unit", "gear"],
 										"players": "all",
 										"source": {
 											"area": "inPlay"
-										},
-										"cardTypes": ["unit", "gear"]
+										}
 									},
 									"count": 1
 								},
-								"kills": true
+								"optional": true
 							}
 						}
 					],
@@ -54461,23 +54556,24 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "hand",
+											"type": "discard",
+											"subject": "select",
 											"amount": 1
 										}
 									]
 								},
-								"optional": true,
+								"kills": true,
 								"select": {
 									"query": {
+										"cardTypes": ["unit", "gear"],
 										"players": "all",
 										"source": {
 											"area": "inPlay"
-										},
-										"cardTypes": ["unit", "gear"]
+										}
 									},
 									"count": 1
 								},
-								"kills": true
+								"optional": true
 							}
 						}
 					]
@@ -54597,7 +54693,7 @@
 							{
 								"costs": [
 									{
-										"type": "disenhanceSelf",
+										"type": "disenhance",
 										"amount": 1
 									}
 								]
@@ -54768,17 +54864,17 @@
 					"played": [
 						{
 							"effect": {
+								"kills": true,
 								"select": {
 									"query": {
+										"cardTypes": [["bomb", "token"]],
 										"players": "team",
 										"source": {
 											"area": "inPlay"
-										},
-										"cardTypes": [["bomb", "token"]]
+										}
 									},
 									"min": 0
 								},
-								"kills": true,
 								"register": {
 									"ending": [
 										{
@@ -54825,7 +54921,8 @@
 							{
 								"costs": [
 									{
-										"type": "banishSelect",
+										"type": "banish",
+										"subject": "select",
 										"amount": 1,
 										"query": {
 											"source": {
@@ -54983,7 +55080,7 @@
 								"modifiers": [
 									{
 										"type": "type",
-										"value": "unit"
+										"addedType": "unit"
 									},
 									{
 										"type": "baseStrength",
@@ -55105,7 +55202,6 @@
 			"ability": {
 				"activatableEffects": [
 					{
-						"taps": true,
 						"costs": [
 							{
 								"costs": [
@@ -55116,7 +55212,21 @@
 								]
 							}
 						],
+						"taps": true,
 						"effect": {
+							"grantAbilities": {
+								"playModifiers": [
+									{
+										"type": "assault",
+										"amount": {
+											"stat": "modifierAmount",
+											"modifier": "shield",
+											"card": "recipient"
+										}
+									}
+								],
+								"duration": "turn"
+							},
 							"select": {
 								"query": {
 									"cardTypes": ["unit"],
@@ -55127,17 +55237,8 @@
 								},
 								"count": 1
 							},
-							"grantAbilities": {
-								"playModifiers": [
-									{
-										"type": "assault",
-										"amount": {
-											"stat": "shield",
-											"card": "recipient"
-										}
-									}
-								],
-								"duration": "turn"
+							"routing": {
+								"subject": "selection"
 							}
 						}
 					}
@@ -55183,7 +55284,8 @@
 										"effect": {
 											"damage": {
 												"amount": {
-													"stat": "shield",
+													"stat": "modifierAmount",
+													"modifier": "shield",
 													"card": {
 														"from": "previousSelection"
 													}
@@ -55272,7 +55374,8 @@
 							{
 								"costs": [
 									{
-										"type": "tapSelect",
+										"type": "tap",
+										"subject": "select",
 										"amount": 1,
 										"matching": ["unit"]
 									}
@@ -55331,8 +55434,9 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelect",
+											"type": "tap",
 											"amount": 1,
+											"subject": "select",
 											"query": {
 												"source": {
 													"cards": "effectSource"
@@ -55340,7 +55444,8 @@
 											}
 										},
 										{
-											"type": "tapSelect",
+											"type": "tap",
+											"subject": "select",
 											"amount": 3,
 											"matching": ["unit"]
 										}
@@ -55481,26 +55586,29 @@
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
-							"initiatingPlayer": "self",
+							"usage": "oncePerTurn",
 							"targetQuery": {
 								"players": "self"
 							},
 							"conditionalsTarget": [
 								{
-									"type": "wasFacedown"
+									"type": "facedown",
+									"scope": "played"
 								}
 							],
-							"usage": "oncePerTurn",
 							"effect": {
 								"draw": 1,
 								"flow": {
 									"sequence": {
 										"effect": {
-											"requirements": {
-												"turnPlayer": "opponent"
-											},
+											"zoneChanges": [
+												{
+													"to": "discard",
+													"event": "discard"
+												}
+											],
 											"select": {
 												"timing": "privateChoice",
 												"query": {
@@ -55510,14 +55618,8 @@
 												},
 												"count": 1
 											},
-											"zoneChanges": [
-												{
-													"to": "discard",
-													"event": "discard"
-												}
-											],
-											"routing": {
-												"subject": "selection"
+											"requirements": {
+												"turnPlayer": "opponent"
 											}
 										}
 									}
@@ -55588,7 +55690,7 @@
 			},
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"initiatingPlayer": "self",
 							"targetQuery": {
@@ -55598,7 +55700,7 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "tapSelf",
+											"type": "tap",
 											"amount": 1
 										},
 										{
@@ -55677,7 +55779,7 @@
 					],
 					"combat": [
 						{
-							"combatRole": "attacking",
+							"eventMultiplicity": "perBatch",
 							"targetQuery": {
 								"cardTypes": ["unit"],
 								"players": "team",
@@ -55685,25 +55787,23 @@
 									"area": "here"
 								}
 							},
-							"eventMultiplicity": "perBatch",
+							"combatRole": "attacking",
 							"effect": {
-								"select": {
-									"query": {
-										"cardTypes": ["unit"],
-										"players": "team",
-										"source": {
-											"cards": "eventSubject"
-										}
-									},
-									"count": 1
-								},
 								"modifiers": [
 									{
 										"type": "strength",
 										"amount": 2,
 										"duration": "turn"
 									}
-								]
+								],
+								"select": {
+									"query": {
+										"source": {
+											"cards": "eventSubject"
+										}
+									},
+									"count": 1
+								}
 							}
 						}
 					]
@@ -55786,7 +55886,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/03ce18a231c7c919875b436b06bbe4e1a99c4831-1039x744.png",
 			"ability": {
 				"effects": {
-					"onKill": [
+					"killed": [
 						{
 							"usage": "oncePerTurn",
 							"usagePerPlayer": true,
@@ -55827,6 +55927,7 @@
 					"hold": [
 						{
 							"effect": {
+								"addPoints": 1,
 								"requirements": {
 									"cards": {
 										"min": 0,
@@ -55834,11 +55935,11 @@
 										"query": {
 											"source": {
 												"area": "manaDeck"
-											}
+											},
+											"includeSource": true
 										}
 									}
-								},
-								"addPoints": 1
+								}
 							}
 						}
 					]
@@ -55896,17 +55997,11 @@
 				"effects": {
 					"conquered": [
 						{
-							"initiatingPlayer": "self",
-							"targetQuery": {
-								"source": {
-									"area": "here"
-								}
-							},
 							"effect": {
 								"modifierGrant": {
 									"query": {
-										"players": "self",
-										"cardTypes": ["unit"]
+										"cardTypes": ["unit"],
+										"players": "self"
 									},
 									"modifiers": [
 										{
@@ -56012,7 +56107,7 @@
 			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/53c096e4bc843a4cfe84fd16d922033b7fcfb330-1039x744.png",
 			"ability": {
 				"effects": {
-					"onPlayed": [
+					"played": [
 						{
 							"usage": "oncePerTurn",
 							"usagePerPlayer": true,
@@ -56070,7 +56165,8 @@
 								"costs": {
 									"costs": [
 										{
-											"type": "hand",
+											"type": "discard",
+											"subject": "select",
 											"amount": 1
 										}
 									],
@@ -56200,6 +56296,581 @@
 						}
 					]
 				}
+			}
+		},
+		{
+			"id": "LGC-029",
+			"name": "Tryndamere, Wrathful",
+			"types": ["unit", "champion", "freljord", "tryndamere"],
+			"description": "[Ganking] (I can move from battlefield to battlefield.)\nWhen I'm dealt damage and survive, if I'm at a battlefield → Put a +1 [S] counter on me. Then, if this is the third time you've played this ability this turn, you gain 1 point.",
+			"strength": 8,
+			"manaTap": 7,
+			"manaRecycle": 1,
+			"colors": ["R"],
+			"image": "https://cdn.piltoverarchive.com/temporary/1797231121804-tsz8cmjphn.png",
+			"ability": {
+				"effects": {
+					"damaged": [
+						{
+							"sourceArea": "site",
+							"conditionalsSource": [
+								{
+									"min": 1,
+									"type": "amount",
+									"amount": {
+										"calculation": {
+											"operation": "subtract",
+											"left": {
+												"stat": "strength",
+												"card": "recipient"
+											},
+											"right": {
+												"stat": "damage",
+												"card": "recipient"
+											}
+										}
+									}
+								}
+							],
+							"effect": {
+								"modifiers": [
+									{
+										"type": "strength",
+										"amount": 1
+									}
+								],
+								"flow": {
+									"sequence": {
+										"effect": {
+											"addPoints": 1,
+											"requirements": {
+												"cards": {
+													"count": {
+														"count": {
+															"event": "abilityTriggered",
+															"card": "effectSource",
+															"role": "subject",
+															"window": "turn",
+															"currentObject": true
+														}
+													},
+													"min": 3,
+													"max": 3
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					]
+				},
+				"playModifiers": [
+					{
+						"type": "ganking"
+					}
+				]
+			}
+		},
+		{
+			"id": "LGC-041",
+			"name": "Scaled Snapper",
+			"types": ["unit", "ionia"],
+			"description": "When I enter, you may → Kill a [gear]",
+			"strength": 4,
+			"manaTap": 5,
+			"manaRecycle": 1,
+			"colors": ["G"],
+			"image": "https://cdn.piltoverarchive.com/temporary/1797208425942-lhzqyvehvuc.jpg",
+			"ability": {
+				"effects": {
+					"entered": [
+						{
+							"effect": {
+								"kills": true,
+								"select": {
+									"query": {
+										"cardTypes": ["gear"],
+										"players": "all",
+										"source": {
+											"area": "inPlay"
+										}
+									},
+									"count": 1
+								},
+								"optional": true
+							}
+						}
+					]
+				}
+			}
+		},
+		{
+			"id": "LGC-056",
+			"name": "Backwoods Ascetic",
+			"types": ["unit", "ionia"],
+			"description": "When I enter → Return a Chaos ([P]) or Order ([Y]) [Card] from your trash to your hand.",
+			"strength": 3,
+			"manaTap": 4,
+			"manaRecycle": 1,
+			"colors": ["G"],
+			"image": "https://cdn.piltoverarchive.com/temporary/1797231138634-epyk3loejks.png",
+			"ability": {
+				"effects": {
+					"entered": [
+						{
+							"effect": {
+								"zoneChanges": [
+									{
+										"to": "hand"
+									}
+								],
+								"select": {
+									"query": {
+										"colors": ["P", "Y"],
+										"source": {
+											"area": "discard"
+										}
+									},
+									"count": 1
+								},
+								"routing": {
+									"subject": "selection"
+								}
+							}
+						}
+					]
+				}
+			}
+		},
+		{
+			"id": "LGC-095",
+			"name": "Piltovan Demolisher",
+			"types": ["unit", "gear", "piltover"],
+			"description": "You may play me to any battlefield.\nAs I enter, put two +1 [S] counters on me for each friendly gear that died this turn.\n[Deflect 3] (Opponents must pay [A] [A] [A] to choose me with a spell or ability.)\nI can't move from battlefields.",
+			"strength": 13,
+			"manaTap": 13,
+			"manaRecycle": 0,
+			"colors": ["B"],
+			"image": "https://cdn.piltoverarchive.com/temporary/1797231151150-8j5g94rvk66.png",
+			"ability": {
+				"effects": {
+					"canPlayTo": [
+						{
+							"playTo": [
+								{
+									"action": "allow",
+									"scope": "sites"
+								}
+							]
+						}
+					],
+					"played": [
+						{
+							"effect": {
+								"modifiers": [
+									{
+										"type": "strength",
+										"amount": {
+											"calculation": {
+												"operation": "multiply",
+												"left": 2,
+												"right": {
+													"count": {
+														"event": "killed",
+														"query": {
+															"player": {
+																"controllerOf": "effectSource"
+															},
+															"relation": "team",
+															"role": "subjectController",
+															"subject": {
+																"cardTypes": ["gear"]
+															}
+														},
+														"window": "turn"
+													}
+												}
+											}
+										}
+									}
+								]
+							},
+							"timing": "playFinalization"
+						}
+					],
+					"canMove": [
+						{
+							"targetQuery": {
+								"source": {
+									"cards": "effectSource"
+								}
+							},
+							"moveTo": [
+								{
+									"action": "disable",
+									"scope": "base"
+								},
+								{
+									"action": "disable",
+									"scope": "sites"
+								}
+							],
+							"targetFromArea": "site"
+						}
+					]
+				},
+				"playModifiers": [
+					{
+						"type": "deflect",
+						"amount": 3
+					}
+				]
+			}
+		},
+		{
+			"id": "LGC-135",
+			"name": "Journey to the Freljord",
+			"types": ["spell"],
+			"description": "Reveal a [Mighty] unit from your collection that's within your Domains. Put it into your hand. (A unit is Mighty while it has 5+ [S].)",
+			"strength": 0,
+			"manaTap": 2,
+			"manaRecycle": 1,
+			"colors": ["O"],
+			"image": "https://cdn.piltoverarchive.com/temporary/1797231161802-7v4z7o49zry.png",
+			"ability": {
+				"effects": {
+					"played": [
+						{
+							"effect": {
+								"select": {
+									"timing": "privateChoice",
+									"query": {
+										"cardTypes": ["unit"],
+										"source": {
+											"area": "sideboard"
+										},
+										"conditional": [
+											{
+												"min": 5,
+												"type": "amount",
+												"amount": {
+													"stat": "strength",
+													"card": "recipient"
+												}
+											}
+										],
+										"withinLeaderColors": true
+									},
+									"count": 1
+								},
+								"routing": {
+									"subject": "selection"
+								},
+								"zoneChanges": [
+									{
+										"to": "hand",
+										"reveal": true
+									}
+								]
+							}
+						}
+					]
+				}
+			}
+		},
+		{
+			"id": "LGC-171",
+			"name": "Conflicted Conscript",
+			"types": ["unit", "noxus"],
+			"description": "When I enter → Pick one –\n* Put a +1 [S] counter on me.\n* Create a 1 [S] Ionian unit token here.",
+			"strength": 2,
+			"manaTap": 3,
+			"manaRecycle": 0,
+			"colors": ["Y"],
+			"image": "https://cdn.piltoverarchive.com/temporary/1797231173584-hq6614y9awu.png",
+			"ability": {
+				"effects": {
+					"entered": [
+						{
+							"effect": {
+								"choice": {
+									"mode": "effect",
+									"options": [
+										{
+											"modifiers": [
+												{
+													"type": "strength",
+													"amount": 1
+												}
+											]
+										},
+										{
+											"spawn": {
+												"name": "ionian",
+												"to": "here",
+												"create": true
+											}
+										}
+									]
+								}
+							}
+						}
+					]
+				}
+			}
+		},
+		{
+			"id": "LGC-205",
+			"name": "Singed, Mad Chemist",
+			"types": ["legend", "singed"],
+			"description": "At the end of each turn, if a friendly token died this turn → Put a +1 [S] counter on a friendly [unit].",
+			"strength": 0,
+			"manaTap": 0,
+			"manaRecycle": 0,
+			"colors": ["R", "B"],
+			"image": "https://cdn.piltoverarchive.com/temporary/1797231185126-7c28kv0ifcg.png",
+			"variants": {
+				"LGC-252": "https://cdn.piltoverarchive.com/temporary/1797231191759-ljv9aqm5wt.png"
+			},
+			"ability": {
+				"effects": {
+					"ending": [
+						{
+							"conditionalsSource": [
+								{
+									"type": "eventCount",
+									"event": "killed",
+									"role": "subjectController",
+									"relation": "team",
+									"cardTypes": ["token"]
+								}
+							],
+							"effect": {
+								"modifiers": [
+									{
+										"type": "strength",
+										"amount": 1
+									}
+								],
+								"select": {
+									"query": {
+										"cardTypes": ["unit"],
+										"players": "team",
+										"source": {
+											"area": "inPlay"
+										}
+									},
+									"count": 1
+								}
+							}
+						}
+					]
+				}
+			}
+		},
+		{
+			"id": "LGC-214",
+			"name": "Upgrade!!!",
+			"types": ["spell"],
+			"description": "Create two Scrap gear tokens (ready), then do this → Choose any number of [gear] you control. They become 3 [S] gear units this turn. (Scrap have \"[Reaction] [T], Kill this: Add [1].\")",
+			"strength": 0,
+			"manaTap": 6,
+			"manaRecycle": 1,
+			"colors": ["G", "B"],
+			"image": "https://cdn.piltoverarchive.com/temporary/1797231202999-hekw4x0ecrs.png",
+			"restrictToLeader": "Heimerdinger",
+			"ability": {
+				"effects": {
+					"played": [
+						{
+							"effect": {
+								"spawn": {
+									"name": "scrap",
+									"to": "base",
+									"count": 2,
+									"statuses": ["ready"],
+									"create": true
+								},
+								"flow": {
+									"sequence": {
+										"timing": "newChain",
+										"effect": {
+											"select": {
+												"query": {
+													"cardTypes": ["gear"],
+													"source": {
+														"area": "inPlay"
+													}
+												},
+												"min": 0
+											},
+											"routing": {
+												"subject": "selection"
+											},
+											"flow": {
+												"sequence": {
+													"effect": {
+														"modifiers": [
+															{
+																"type": "type",
+																"addedType": "unit",
+																"duration": "turn"
+															},
+															{
+																"type": "baseStrength",
+																"amount": 3,
+																"duration": "turn"
+															}
+														],
+														"routing": {
+															"subject": "previousSelection"
+														}
+													}
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					]
+				}
+			}
+		},
+		{
+			"id": "LGC-223",
+			"name": "Lux, Light of Demacia",
+			"types": ["legend", "lux"],
+			"description": "During a showdown where you or an ally [United], each spell and ability you play has [Repeat] [2] [A]. (You may pay the additional cost to repeat its effect if the showdown began with 2+ friendly units.)",
+			"strength": 0,
+			"manaTap": 0,
+			"manaRecycle": 0,
+			"colors": ["Y", "B"],
+			"image": "https://cdn.piltoverarchive.com/temporary/1797231213951-zngyjt4cx9m.png",
+			"ability": {
+				"effects": {
+					"passiveModifiers": [
+						{
+							"targetQuery": {
+								"players": "self"
+							},
+							"effect": {
+								"modifiers": [
+									{
+										"type": "repeat",
+										"costs": {
+											"costs": [
+												{
+													"type": "mana",
+													"amount": 2
+												},
+												{
+													"type": "manaRecycle",
+													"amount": 1
+												}
+											]
+										},
+										"appliesTo": ["spells", "abilities"]
+									}
+								]
+							},
+							"conditionalsSource": [
+								{
+									"type": "showdown",
+									"anywhere": true
+								},
+								{
+									"type": "startingUnits",
+									"min": 2
+								}
+							]
+						}
+					]
+				}
+			}
+		},
+		{
+			"id": "LGC-239",
+			"name": "Wanderer's Seal",
+			"types": ["gear"],
+			"description": "[Reaction] [T]: Add [A]. (Abilities that add resources can't be reacted to.)",
+			"strength": 0,
+			"manaTap": 1,
+			"manaRecycle": 1,
+			"colors": [],
+			"image": "https://cdn.piltoverarchive.com/temporary/1797231229825-0y63yoj400wm.png",
+			"ability": {
+				"activatableEffects": [
+					{
+						"taps": true,
+						"effect": {
+							"addResource": {
+								"costs": [
+									{
+										"type": "manaRecycle",
+										"amount": 1
+									}
+								]
+							}
+						},
+						"actionWindows": ["contesting", "response"]
+					}
+				]
+			}
+		},
+		{
+			"id": "LGC-T01",
+			"name": "Ionian",
+			"types": ["unit", "token", "ionia"],
+			"description": "",
+			"strength": 1,
+			"manaTap": 0,
+			"manaRecycle": 0,
+			"colors": [],
+			"image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/7c3362dc6e6e6fb724ef31b061a44d2976f5b01f-744x1039.png"
+		},
+		{
+			"id": "LGC-T02",
+			"name": "Scrap",
+			"types": ["gear", "token"],
+			"description": "[Reaction] [T], Kill this: Add [1]. (Abilities that add resources can't be reacted to.)",
+			"strength": 0,
+			"manaTap": 0,
+			"manaRecycle": 0,
+			"colors": [],
+			"image": "https://cdn.piltoverarchive.com/temporary/1797231348894-iwemfjjx5y.png",
+			"variants": {
+				"LGC-T06": "https://cdn.piltoverarchive.com/temporary/1797231348894-iwemfjjx5y.png",
+				"LGC-T07": "https://cdn.piltoverarchive.com/temporary/1797231380375-jdecz1ni6do.png"
+			},
+			"ability": {
+				"activatableEffects": [
+					{
+						"costs": [
+							{
+								"costs": [
+									{
+										"type": "kill",
+										"amount": 1
+									}
+								]
+							}
+						],
+						"taps": true,
+						"effect": {
+							"addResource": {
+								"costs": [
+									{
+										"type": "mana",
+										"amount": 1
+									}
+								]
+							}
+						},
+						"actionWindows": ["contesting", "response"]
+					}
+				]
 			}
 		}
 	]
